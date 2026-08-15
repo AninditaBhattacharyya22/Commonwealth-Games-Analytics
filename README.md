@@ -65,6 +65,15 @@ The Power BI dashboard provides an interactive view of:
 - India's performance by sport
 - India's top medal-winning athletes
 
+
+### Overall Commonwealth Games Analysis
+
+![Overall Dashboard](PROJECT%20DASHBOARD%201.png)
+
+### India's Commonwealth Games Performance
+
+![India Dashboard](PROJECT%20DASHBOARD%202.png)
+
 ## 💡 Conclusion
 
 This project helped me understand how historical data can be transformed into meaningful insights using data analytics techniques. By combining Python for data analysis, SQL for querying and Power BI for visualization, I explored the performance of countries, sports and athletes across the Commonwealth Games.
